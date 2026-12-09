@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `mirror` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # mirror
 
 **Login and reset responses that don't reveal whether an account exists — user enumeration proven blocked both ways in CI.**
